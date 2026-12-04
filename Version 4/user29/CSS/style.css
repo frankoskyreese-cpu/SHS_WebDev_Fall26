@@ -20,18 +20,43 @@
 }
 
 .red {
-	background-color: #ff0000;
+	background-color: #ff0095;
 }
 
-td{
-	padding:20px;
+td {
+	padding: 20px;
 }
 
-table{
+table {
 	margin-left: auto;
 	margin-right: auto;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	text-align: center;
 }
+.title{
+  color: rgb(0, 0, 0);
+  font-family: 'Trebuchet MS', sans-serif; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: .5rem;
+}
+#morecontent { background-image: url("images/Leopard.png");
+  
+ 
+}
+*{ border: solid 3px rgb(255, 203, 243);
+   
+}
+ 
