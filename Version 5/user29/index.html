@@ -81,6 +81,12 @@ a.skip-main:focus,a.skip-main:active {
     text-align: center;
     font-size: 1.2em;
     z-index: 999;
+   
+    .table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-color-type: var(--bs-table-striped-color);
+  --bs-table-bg-type: rgba(255, 0, 0, 0.3)
+}
+
 } 
     </style>
 
